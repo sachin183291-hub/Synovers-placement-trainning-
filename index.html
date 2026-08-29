@@ -3,534 +3,1069 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Synovers Technologies | Python + AI Placement Training</title>
-    <meta name="description" content="Official 10-Day Advanced Industry-Oriented Python + AI Placement Training Program by Synovers Technologies.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+    <title>Synovers Technologies | Enterprise Placement Training</title>
     <link rel="stylesheet" href="style.css">
-    <!-- FontAwesome for Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
-    <!-- Background Elements -->
-    <div class="bg-glow glow-1"></div>
-    <div class="bg-glow glow-2"></div>
-    <div class="bg-grid"></div>
-
-    <header class="header">
-        <div class="container header-container">
-            <div class="logo">
-                <img src="assets/logo.jpg" alt="Synovers Technologies" class="nav-logo">
+    <!-- Sticky Header -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo-container" onclick="showView('landing-view')">
+                <img src="assets/logo.jpg" alt="Synovers Technologies Logo" class="nav-logo">
             </div>
-            <div class="nav-actions">
-                <a href="#syllabus" class="cta-btn sm-hidden">View Syllabus</a>
+            <div class="nav-links" id="dynamic-nav">
+                <!-- Dynamically populated by JS based on current view -->
             </div>
         </div>
-    </header>
+        <div class="scroll-progress-container">
+            <div class="scroll-progress-bar" id="scroll-bar"></div>
+        </div>
+    </nav>
 
-    <main>
+    <!-- ============================================== -->
+    <!-- LANDING VIEW (ENTERPRISE) -->
+    <!-- ============================================== -->
+    <div id="landing-view" class="view-section">
+        
         <!-- HERO SECTION -->
-        <section class="hero" id="hero">
-            <div class="container hero-content reveal">
-                <div class="hero-brand">SYNOVERS TECHNOLOGIES</div>
-                <h1 class="hero-title">Python + AI <br>Placement Training</h1>
-                <p class="hero-subtitle">10-Day Advanced Industry-Oriented Program</p>
-                <p class="hero-statement">"From Python Foundations to AI-Powered Industry Applications."</p>
-                
-                <div class="badges">
-                    <span class="badge"><i class="fa-regular fa-clock"></i> 10 Days</span>
-                    <span class="badge"><i class="fa-solid fa-laptop-code"></i> Advanced Training</span>
-                    <span class="badge"><i class="fa-solid fa-brain"></i> AI Integrated</span>
-                    <span class="badge"><i class="fa-solid fa-briefcase"></i> Placement Focused</span>
-                </div>
-            </div>
-        </section>
-
-        <!-- TRAINING OVERVIEW -->
-        <section class="overview reveal" id="overview">
-            <div class="container">
-                <div class="overview-bar glass-card">
-                    <div class="overview-item">
-                        <span class="label">Program</span>
-                        <span class="value">Python + AI Placement Training</span>
-                    </div>
-                    <div class="overview-item">
-                        <span class="label">Duration</span>
-                        <span class="value">10 Days</span>
-                    </div>
-                    <div class="overview-item">
-                        <span class="label">Target Audience</span>
-                        <span class="value">2nd & 3rd Year Students</span>
-                    </div>
-                    <div class="overview-item">
-                        <span class="label">Level</span>
-                        <span class="value">Foundation &rarr; Advanced &rarr; Industry Ready</span>
-                    </div>
-                    <div class="overview-item">
-                        <span class="label">Focus</span>
-                        <span class="value">Python + Backend + Database + AI + Placement</span>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- CORE LEARNING JOURNEY -->
-        <section class="journey reveal" id="journey">
-            <div class="container">
-                <h2 class="section-title">Core Learning Journey</h2>
-                <div class="roadmap">
-                    <div class="roadmap-line"></div>
-                    <div class="node">Python Foundation</div>
-                    <div class="arrow">&darr;</div>
-                    <div class="node">Problem Solving</div>
-                    <div class="arrow">&darr;</div>
-                    <div class="node">Data Structures</div>
-                    <div class="arrow">&darr;</div>
-                    <div class="node">Functions & OOP</div>
-                    <div class="arrow">&darr;</div>
-                    <div class="node">Advanced Python</div>
-                    <div class="arrow">&darr;</div>
-                    <div class="node highlight-node">AI Mini Project</div>
-                    <div class="arrow">&darr;</div>
-                    <div class="node">Performance & Concurrency</div>
-                    <div class="arrow">&darr;</div>
-                    <div class="node">Database Engineering</div>
-                    <div class="arrow">&darr;</div>
-                    <div class="node">REST API & Flask</div>
-                    <div class="arrow">&darr;</div>
-                    <div class="node highlight-node">Generative AI Integration</div>
-                    <div class="arrow">&darr;</div>
-                    <div class="node highlight-node">RAG & AI Workflows</div>
-                    <div class="arrow">&darr;</div>
-                    <div class="node highlight-node">Industry AI Application</div>
-                    <div class="arrow">&darr;</div>
-                    <div class="node final-node">Placement Readiness</div>
-                </div>
-            </div>
-        </section>
-
-        <!-- 10-DAY TRAINING PROGRAM -->
-        <section class="syllabus reveal" id="syllabus">
-            <div class="container">
-                <h2 class="section-title">10-Day Training Program</h2>
-                
-                <div class="timeline">
-                    
-                    <!-- PART 1 -->
-                    <div class="part-divider reveal-card">
-                        <div class="part-badge">PART 1</div>
-                        <h3 class="part-title">Python Foundation & Core Concepts</h3>
-                    </div>
-
-                    <!-- DAY 01 -->
-                    <div class="day-card glass-card reveal-card">
-                        <div class="day-header">
-                            <div class="day-badge">DAY 01</div>
-                            <i class="fa-brands fa-python day-icon"></i>
-                        </div>
-                        <h3 class="day-title">Python Foundation & Intelligent Problem Solving</h3>
-                        <p class="day-purpose">Build strong Python fundamentals and structured problem-solving ability.</p>
-                        <ul class="topic-list">
-                            <li>Python Execution Model</li>
-                            <li>Variables & Object References</li>
-                            <li>Data Types & Type Conversion</li>
-                            <li>Operators & Expressions</li>
-                            <li>Conditional Logic</li>
-                            <li>Loops & Iteration</li>
-                            <li>Pattern-Based Problem Solving</li>
-                            <li>AI-Oriented Problem Decomposition</li>
-                        </ul>
-                    </div>
-
-                    <!-- DAY 02 -->
-                    <div class="day-card glass-card reveal-card">
-                        <div class="day-header">
-                            <div class="day-badge">DAY 02</div>
-                            <i class="fa-solid fa-database day-icon"></i>
-                        </div>
-                        <h3 class="day-title">Data Structures & Version Control (Git/GitHub)</h3>
-                        <p class="day-purpose">Develop efficient data handling skills and manage your codebase with Git & GitHub.</p>
-                        <ul class="topic-list">
-                            <li>Lists, Tuples, Sets & Dictionaries</li>
-                            <li>Nested Data Structures</li>
-                            <li>Mutable vs Immutable Objects</li>
-                            <li>Comprehensions</li>
-                            <li>enumerate(), zip(), map() & filter()</li>
-                            <li>What is Version Control?</li>
-                            <li>Git Basics (init, add, commit)</li>
-                            <li>Pushing to GitHub</li>
-                            <li>Managing Repositories</li>
-                        </ul>
-                    </div>
-
-                    <!-- DAY 03 -->
-                    <div class="day-card glass-card reveal-card">
-                        <div class="day-header">
-                            <div class="day-badge">DAY 03</div>
-                            <i class="fa-solid fa-code day-icon"></i>
-                        </div>
-                        <h3 class="day-title">Functions, Functional Programming & AI Utilities</h3>
-                        <p class="day-purpose">Build reusable, modular and scalable Python logic.</p>
-                        <ul class="topic-list">
-                            <li>Function Design</li>
-                            <li>Scope & LEGB Rule</li>
-                            <li>*args & **kwargs</li>
-                            <li>Lambda Functions</li>
-                            <li>Higher-Order Functions</li>
-                            <li>Recursion</li>
-                            <li>Functional Programming Patterns</li>
-                            <li>Reusable AI Utility Functions</li>
-                            <li>Data Transformation Pipelines</li>
-                        </ul>
-                    </div>
-
-                    <!-- DAY 04 -->
-                    <div class="day-card glass-card reveal-card">
-                        <div class="day-header">
-                            <div class="day-badge">DAY 04</div>
-                            <i class="fa-solid fa-cubes day-icon"></i>
-                        </div>
-                        <h3 class="day-title">Object-Oriented Programming & AI Architecture</h3>
-                        <p class="day-purpose">Understand how scalable Python and AI applications are architected.</p>
-                        <ul class="topic-list">
-                            <li>Classes & Objects</li>
-                            <li>Encapsulation</li>
-                            <li>Inheritance</li>
-                            <li>Polymorphism</li>
-                            <li>Abstraction</li>
-                            <li>Composition</li>
-                            <li>Method Resolution Order</li>
-                            <li>Object-Oriented Application Architecture</li>
-                            <li>Reusable AI Components</li>
-                        </ul>
-                    </div>
-
-                    <!-- DAY 05 -->
-                    <div class="day-card glass-card milestone-card reveal-card">
-                        <div class="day-header">
-                            <div class="day-badge milestone-badge">DAY 05 — PRACTICAL MILESTONE</div>
-                            <i class="fa-solid fa-rocket day-icon"></i>
-                        </div>
-                        <h3 class="day-title">Advanced Python & AI Mini Project</h3>
-                        <ul class="topic-list">
-                            <li>Magic / Dunder Methods</li>
-                            <li>Iterators</li>
-                            <li>Generators & yield</li>
-                            <li>Decorators</li>
-                            <li>Context Managers</li>
-                            <li>Exception Handling</li>
-                            <li>JSON & File Processing</li>
-                            <li>API Data Handling</li>
-                            <li>AI API Integration</li>
-                            <li>Prompt Engineering Fundamentals</li>
-                        </ul>
-                        
-                        <div class="project-box">
-                            <div class="project-label">Mini Project — Practical Application</div>
-                            <h4 class="project-title">AI-Powered Smart Expense Analyzer</h4>
-                            <div class="architecture-flow">
-                                User Input &rarr; Python Processing &rarr; Expense Data &rarr; AI Analysis &rarr; Smart Insights
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- PART 2 -->
-                    <div class="part-divider reveal-card">
-                        <div class="part-badge">PART 2</div>
-                        <h3 class="part-title">Advanced Python, Databases & AI Workflows</h3>
-                    </div>
-
-                    <!-- DAY 06 -->
-                    <div class="day-card glass-card reveal-card">
-                        <div class="day-header">
-                            <div class="day-badge">DAY 06</div>
-                            <i class="fa-solid fa-microchip day-icon"></i>
-                        </div>
-                        <h3 class="day-title">Python Performance, Data Pipelines & AI Workflows</h3>
-                        <p class="day-purpose">Introduce performance engineering and intelligent data-processing workflows.</p>
-                        <ul class="topic-list">
-                            <li>Python Memory Model</li>
-                            <li>Garbage Collection</li>
-                            <li>Time & Space Complexity</li>
-                            <li>Big-O Analysis</li>
-                            <li>Profiling & Optimization</li>
-                            <li>Multithreading</li>
-                            <li>Multiprocessing</li>
-                            <li>Asynchronous Programming</li>
-                            <li>AI Data Processing Pipelines</li>
-                            <li>Batch vs Real-Time Processing</li>
-                            <li>AI Workflow Design</li>
-                        </ul>
-                    </div>
-
-                    <!-- DAY 07 -->
-                    <div class="day-card glass-card reveal-card">
-                        <div class="day-header">
-                            <div class="day-badge">DAY 07</div>
-                            <i class="fa-solid fa-server day-icon"></i>
-                        </div>
-                        <h3 class="day-title">Database Engineering & AI Data Layer</h3>
-                        <p class="day-purpose">Connect traditional database engineering with modern AI data architectures.</p>
-                        <ul class="topic-list">
-                            <li>Relational Database Architecture</li>
-                            <li>SQL Queries</li>
-                            <li>Joins & Subqueries</li>
-                            <li>Database Normalization</li>
-                            <li>Transactions</li>
-                            <li>Python Database Connectivity</li>
-                            <li>SQLAlchemy ORM</li>
-                            <li>AI Data Storage Architecture</li>
-                            <li>Vector Database Concepts</li>
-                            <li>Embeddings</li>
-                            <li>Semantic Search</li>
-                        </ul>
-                        <div class="visual-transition">
-                            <span>SQL Database</span>
-                            <i class="fa-solid fa-arrow-right"></i>
-                            <span>Vector Data</span>
-                            <i class="fa-solid fa-arrow-right"></i>
-                            <span>Embeddings</span>
-                            <i class="fa-solid fa-arrow-right"></i>
-                            <span class="highlight-text">Semantic Search</span>
-                        </div>
-                    </div>
-
-                    <!-- DAY 08 -->
-                    <div class="day-card glass-card reveal-card">
-                        <div class="day-header">
-                            <div class="day-badge">DAY 08</div>
-                            <i class="fa-solid fa-network-wired day-icon"></i>
-                        </div>
-                        <h3 class="day-title">REST API, Flask & Generative AI Integration</h3>
-                        <p class="day-purpose">Build the foundation for AI-enabled backend applications.</p>
-                        <ul class="topic-list">
-                            <li>Client–Server Architecture</li>
-                            <li>HTTP & REST</li>
-                            <li>API Design</li>
-                            <li>JSON Serialization</li>
-                            <li>Flask Backend</li>
-                            <li>REST API Development</li>
-                            <li>API Authentication</li>
-                            <li>Postman API Testing</li>
-                            <li>Generative AI API Integration</li>
-                            <li>Prompt Engineering</li>
-                            <li>Structured AI Responses</li>
-                            <li>AI + Backend Integration</li>
-                        </ul>
-                        <div class="architecture-flow">
-                            Frontend &rarr; Flask &rarr; REST API &rarr; Database &rarr; <span class="highlight-text">AI Service</span>
-                        </div>
-                    </div>
-
-                    <!-- DAY 09 -->
-                    <div class="day-card glass-card reveal-card">
-                        <div class="day-header">
-                            <div class="day-badge">DAY 09</div>
-                            <i class="fa-solid fa-robot day-icon"></i>
-                        </div>
-                        <h3 class="day-title">Intelligent Applications & AI Automation</h3>
-                        <p class="day-purpose">Introduce modern AI application architecture and automation workflows.</p>
-                        <ul class="topic-list">
-                            <li>User Authentication</li>
-                            <li>Role-Based Authorization</li>
-                            <li>API–Database Integration</li>
-                            <li>Environment Configuration</li>
-                            <li>Python Automation</li>
-                            <li>LLM-Based Application Workflows</li>
-                            <li>AI Agents</li>
-                            <li>Tool Calling Concepts</li>
-                            <li>Retrieval-Augmented Generation (RAG)</li>
-                            <li>Knowledge-Based Q&A</li>
-                            <li>AI-Powered Automation</li>
-                        </ul>
-                        <div class="architecture-flow">
-                            User Query &rarr; LLM &rarr; RAG / Tools &rarr; Knowledge Source &rarr; <span class="highlight-text">Intelligent Response</span>
-                        </div>
-                    </div>
-
-                    <!-- DAY 10 -->
-                    <div class="day-card glass-card final-case-card reveal-card">
-                        <div class="day-header">
-                            <div class="day-badge milestone-badge">DAY 10 — FINAL PROJECT</div>
-                            <i class="fa-solid fa-graduation-cap day-icon"></i>
-                        </div>
-                        <h3 class="day-title">Student Information & Results Management System</h3>
-                        <p class="case-study-note">A comprehensive Python-based project integrating all the core concepts learned.</p>
-                        
-                        <div class="case-study-grid">
-                            <div class="cs-module">
-                                <h4>Core Features</h4>
-                                <ul>
-                                    <li>Student Profile Creation & Management</li>
-                                    <li>Course & Grades Entry</li>
-                                    <li>Database Integration (CRUD Operations)</li>
-                                    <li>Result Calculation & Marksheet Generation</li>
-                                    <li>Search & Filter Capabilities</li>
-                                    <li>Data Export (CSV/JSON)</li>
-                                </ul>
-                            </div>
-                            <div class="cs-module ai-module">
-                                <h4>Technical Focus</h4>
-                                <ul>
-                                    <li>Object-Oriented Programming (OOP)</li>
-                                    <li>Relational Database Management</li>
-                                    <li>Data Structures & Collections</li>
-                                    <li>Error Handling & Validation</li>
-                                    <li>Modular Python Architecture</li>
-                                    <li>Version Control Integration</li>
-                                </ul>
-                            </div>
-                        </div>
-
-                        <div class="tech-architecture">
-                            <h4>Project Workflow</h4>
-                            <div class="arch-stack">
-                                <div class="arch-layer">User Input & Data Entry</div>
-                                <div class="arrow">&darr;</div>
-                                <div class="arch-layer highlight-layer">Python Processing Logic</div>
-                                <div class="arrow">&darr;</div>
-                                <div class="arch-layer">Database Storage (SQL)</div>
-                                <div class="arrow">&darr;</div>
-                                <div class="arch-layer">Data Retrieval & Calculation</div>
-                                <div class="arrow">&darr;</div>
-                                <div class="arch-layer ai-layer">Final Output & Reports</div>
-                            </div>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-        </section>
-
-        <!-- PLACEMENT READINESS -->
-        <section class="placement reveal" id="placement">
-            <div class="container">
-                <h2 class="section-title">Placement Readiness</h2>
-                <div class="placement-grid">
-                    <div class="placement-card glass-card">
-                        <i class="fa-solid fa-code placement-icon"></i>
-                        <h3>Python Coding</h3>
-                        <p>Advanced coding problems and Python challenges.</p>
-                    </div>
-                    <div class="placement-card glass-card">
-                        <i class="fa-solid fa-database placement-icon"></i>
-                        <h3>SQL</h3>
-                        <p>Query writing, joins, subqueries and database scenarios.</p>
-                    </div>
-                    <div class="placement-card glass-card">
-                        <i class="fa-solid fa-bug placement-icon"></i>
-                        <h3>Debugging</h3>
-                        <p>Identify, analyse and resolve programming issues.</p>
-                    </div>
-                    <div class="placement-card glass-card">
-                        <i class="fa-solid fa-server placement-icon"></i>
-                        <h3>Backend</h3>
-                        <p>Flask, REST API and authentication concepts.</p>
-                    </div>
-                    <div class="placement-card glass-card">
-                        <i class="fa-solid fa-brain placement-icon"></i>
-                        <h3>AI Integration</h3>
-                        <p>Generative AI APIs, prompts, RAG and intelligent workflows.</p>
-                    </div>
-                    <div class="placement-card glass-card">
-                        <i class="fa-solid fa-comments placement-icon"></i>
-                        <h3>Technical Interview</h3>
-                        <p>Python, SQL, backend and AI-oriented interview preparation.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- PROGRAM OUTCOMES -->
-        <section class="outcomes reveal" id="outcomes">
-            <div class="container">
-                <h2 class="section-title">What Students Will Gain</h2>
-                <div class="outcomes-grid">
-                    <div class="outcome-card glass-card">
-                        <h4>Advanced Python</h4>
-                        <p>Build modular and efficient Python applications.</p>
-                    </div>
-                    <div class="outcome-card glass-card">
-                        <h4>Backend Development</h4>
-                        <p>Develop Flask-based backend systems and APIs.</p>
-                    </div>
-                    <div class="outcome-card glass-card">
-                        <h4>Database Engineering</h4>
-                        <p>Work with SQL, ORM and structured data systems.</p>
-                    </div>
-                    <div class="outcome-card glass-card">
-                        <h4>Generative AI</h4>
-                        <p>Integrate AI capabilities into Python applications.</p>
-                    </div>
-                    <div class="outcome-card glass-card">
-                        <h4>AI Application Development</h4>
-                        <p>Understand RAG, embeddings, semantic search and AI workflows.</p>
-                    </div>
-                    <div class="outcome-card glass-card">
-                        <h4>Problem Solving</h4>
-                        <p>Approach placement-oriented coding problems systematically.</p>
-                    </div>
-                    <div class="outcome-card glass-card">
-                        <h4>Industry Exposure</h4>
-                        <p>Understand how Python and AI technologies come together in real applications.</p>
-                    </div>
-                    <div class="outcome-card glass-card highlight-border">
-                        <h4>Placement Readiness</h4>
-                        <p>Prepare for Python, SQL, backend and AI technical interviews.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- TECHNOLOGY ECOSYSTEM -->
-        <section class="tech-ecosystem reveal" id="tech">
-            <div class="container">
-                <h2 class="section-title">Technology Ecosystem</h2>
-                <div class="tech-grid">
-                    <div class="tech-item"><i class="fa-brands fa-python"></i> Python</div>
-                    <div class="tech-item"><i class="fa-brands fa-python"></i> Advanced Python</div>
-                    <div class="tech-item"><i class="fa-solid fa-database"></i> SQL</div>
-                    <div class="tech-item"><i class="fa-solid fa-server"></i> SQLite</div>
-                    <div class="tech-item"><i class="fa-solid fa-layer-group"></i> SQLAlchemy</div>
-                    <div class="tech-item"><i class="fa-solid fa-pepper-hot"></i> Flask</div>
-                    <div class="tech-item"><i class="fa-solid fa-network-wired"></i> REST API</div>
-                    <div class="tech-item"><i class="fa-solid fa-rocket"></i> Postman</div>
-                    <div class="tech-item"><i class="fa-solid fa-code"></i> JSON</div>
-                    <div class="tech-item ai-tech"><i class="fa-solid fa-brain"></i> Generative AI</div>
-                    <div class="tech-item ai-tech"><i class="fa-solid fa-message"></i> Prompt Engineering</div>
-                    <div class="tech-item ai-tech"><i class="fa-solid fa-chart-scatter"></i> Embeddings</div>
-                    <div class="tech-item ai-tech"><i class="fa-solid fa-database"></i> Vector DB Concepts</div>
-                    <div class="tech-item ai-tech"><i class="fa-solid fa-diagram-project"></i> RAG</div>
-                    <div class="tech-item ai-tech"><i class="fa-solid fa-robot"></i> AI Agents</div>
-                    <div class="tech-item"><i class="fa-brands fa-git-alt"></i> Git & GitHub</div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <!-- FINAL SECTION / FOOTER -->
-    <footer class="footer">
-        <div class="container footer-content reveal">
-            <div class="footer-logo">
-                <img src="assets/logo.jpg" alt="Synovers Technologies" class="footer-img-logo">
-            </div>
-            <h2 class="footer-title">Building Industry-Ready Python & AI Talent</h2>
-            <div class="footer-path">
-                Python &rarr; Backend &rarr; AI &rarr; Industry Applications &rarr; Placement Readiness
-            </div>
-            <a href="#hero" class="cta-btn footer-cta">10-Day Python + AI Placement Training</a>
+        <header class="enterprise-hero" id="about">
+            <div class="hero-bg-overlay"></div>
+            <div class="hero-tech-pattern"></div>
             
-            <div class="footer-contact">
-                <p><i class="fa-solid fa-location-dot"></i> 4/97, Nehru Street, Coimbatore North, TN</p>
-                <p><i class="fa-solid fa-phone"></i> +91 93446 26768</p>
+            <div class="container hero-content">
+                <div class="hero-badge reveal">ESTABLISHED TECHNOLOGY & INDUSTRY SOLUTIONS COMPANY</div>
+                <h1 class="reveal delay-1">10+ Years of Technology.<br><span>Innovation. Industry Experience.</span></h1>
+                <p class="hero-subtitle reveal delay-2">
+                    Synovers Technologies brings industry experience, emerging technologies and practical skill development together to create meaningful technology solutions and industry-ready talent.
+                </p>
+
+                <div class="hero-msme-recognition reveal delay-2">
+                    <img src="https://cdn.corenexis.com/f/d7GCOYvhtj3.png" alt="Govt. of India MSME Logo" class="hero-msme-logo">
+                    <div class="hero-msme-text">
+                        <span class="msme-small">Registered Entity</span>
+                        <span class="msme-bold">Ministry of MSME, Govt. of India</span>
+                    </div>
+                </div>
+                
+                <div class="experience-indicators reveal delay-3">
+                    <div class="indicator-item">
+                        <span class="indicator-value">10+ YEARS</span>
+                        <span class="indicator-label">Industry Experience</span>
+                    </div>
+                    <div class="indicator-item">
+                        <span class="indicator-value">TECHNOLOGY</span>
+                        <span class="indicator-label">Driven</span>
+                    </div>
+                    <div class="indicator-item">
+                        <span class="indicator-value">AI</span>
+                        <span class="indicator-label">Enabled</span>
+                    </div>
+                    <div class="indicator-item">
+                        <span class="indicator-value">INDUSTRY</span>
+                        <span class="indicator-label">Focused</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- TRAINING PROGRAM SHOWCASE -->
+        <section id="programs" class="program-showcase section-pad">
+            <div class="container">
+                <div class="section-header center reveal">
+                    <h2 class="enterprise-title">INDUSTRY-ORIENTED PLACEMENT TRAINING</h2>
+                    <p class="enterprise-subtitle">Advanced technology training designed to bridge the gap between academic learning and industry requirements.</p>
+                </div>
+
+                <div class="premium-program-cards">
+                    <!-- Python Card -->
+                    <div class="premium-card python-premium reveal">
+                        <div class="card-bg-effect py-effect"></div>
+                        <div class="card-content">
+                            <div class="card-icon"><i class="fab fa-python"></i></div>
+                            <h3>PYTHON + AI</h3>
+                            <ul class="premium-features">
+                                <li><i class="fas fa-check-circle"></i> Advanced Python</li>
+                                <li><i class="fas fa-check-circle"></i> Backend Development</li>
+                                <li><i class="fas fa-check-circle"></i> Generative AI</li>
+                                <li><i class="fas fa-check-circle"></i> AI Application Development</li>
+                                <li><i class="fas fa-check-circle"></i> Placement Readiness</li>
+                            </ul>
+                            <button class="btn btn-premium btn-py" onclick="showView('python-view')">
+                                EXPLORE PYTHON PROGRAM <span>&rarr;</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Java Card -->
+                    <div class="premium-card java-premium reveal delay-1">
+                        <div class="card-bg-effect jv-effect"></div>
+                        <div class="card-content">
+                            <div class="card-icon"><i class="fab fa-java"></i></div>
+                            <h3>JAVA + AI</h3>
+                            <ul class="premium-features">
+                                <li><i class="fas fa-check-circle"></i> Advanced Java</li>
+                                <li><i class="fas fa-check-circle"></i> Spring Boot</li>
+                                <li><i class="fas fa-check-circle"></i> Backend Development</li>
+                                <li><i class="fas fa-check-circle"></i> Generative AI</li>
+                                <li><i class="fas fa-check-circle"></i> Placement Readiness</li>
+                            </ul>
+                            <button class="btn btn-premium btn-jv" onclick="showView('java-view')">
+                                EXPLORE JAVA PROGRAM <span>&rarr;</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- COMPANY POSITIONING -->
+        <section class="positioning-section section-pad dark-section">
+            <div class="container">
+                <div class="section-header center reveal">
+                    <h2 class="enterprise-title text-white">TECHNOLOGY MEETS INDUSTRY</h2>
+                </div>
+                
+                <div class="visual-flow-vertical reveal">
+                    <div class="flow-step"><span class="step-num">1</span> INDUSTRY EXPERIENCE</div>
+                    <div class="flow-arrow"><i class="fas fa-arrow-down"></i></div>
+                    <div class="flow-step"><span class="step-num">2</span> TECHNOLOGY</div>
+                    <div class="flow-arrow"><i class="fas fa-arrow-down"></i></div>
+                    <div class="flow-step"><span class="step-num">3</span> ARTIFICIAL INTELLIGENCE</div>
+                    <div class="flow-arrow"><i class="fas fa-arrow-down"></i></div>
+                    <div class="flow-step"><span class="step-num">4</span> PRACTICAL LEARNING</div>
+                    <div class="flow-arrow"><i class="fas fa-arrow-down"></i></div>
+                    <div class="flow-step final-step"><span class="step-num">5</span> INDUSTRY-READY TALENT</div>
+                </div>
+                
+                <p class="positioning-statement reveal center">
+                    "With a strong industry foundation, Synovers Technologies focuses on connecting technology knowledge with practical application and future-ready skills."
+                </p>
+            </div>
+        </section>
+
+        <!-- CORE TECHNOLOGY AREAS -->
+        <section id="technology" class="technology-section section-pad">
+            <div class="container">
+                <div class="section-header center reveal">
+                    <h2 class="enterprise-title">CORE TECHNOLOGY AREAS</h2>
+                </div>
+                
+                <div class="tech-grid reveal">
+                    <div class="tech-card">
+                        <i class="fab fa-python tech-icon" style="color: #0284C7;"></i>
+                        <h4>PYTHON</h4>
+                    </div>
+                    <div class="tech-card">
+                        <i class="fab fa-java tech-icon" style="color: #F97316;"></i>
+                        <h4>JAVA</h4>
+                    </div>
+                    <div class="tech-card">
+                        <i class="fas fa-brain tech-icon" style="color: #6366F1;"></i>
+                        <h4>ARTIFICIAL INTELLIGENCE</h4>
+                    </div>
+                    <div class="tech-card">
+                        <i class="fas fa-robot tech-icon" style="color: #10B981;"></i>
+                        <h4>GENERATIVE AI</h4>
+                    </div>
+                    <div class="tech-card">
+                        <i class="fas fa-code tech-icon" style="color: #3B82F6;"></i>
+                        <h4>SOFTWARE DEVELOPMENT</h4>
+                    </div>
+                    <div class="tech-card">
+                        <i class="fas fa-server tech-icon" style="color: #8B5CF6;"></i>
+                        <h4>BACKEND TECHNOLOGIES</h4>
+                    </div>
+                    <div class="tech-card">
+                        <i class="fas fa-database tech-icon" style="color: #F43F5E;"></i>
+                        <h4>DATABASE TECHNOLOGIES</h4>
+                    </div>
+                    <div class="tech-card">
+                        <i class="fas fa-network-wired tech-icon" style="color: #06B6D4;"></i>
+                        <h4>API DEVELOPMENT</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- WHY THIS TRAINING -->
+        <section id="industry-readiness" class="readiness-section section-pad bg-light">
+            <div class="container">
+                <div class="section-header center reveal">
+                    <h2 class="enterprise-title">FROM ACADEMIC LEARNING TO INDUSTRY READINESS</h2>
+                </div>
+                
+                <div class="readiness-flow reveal">
+                    <div class="r-step">
+                        <div class="r-icon"><i class="fas fa-graduation-cap"></i></div>
+                        <h5>ACADEMIC FOUNDATION</h5>
+                    </div>
+                    <div class="r-arrow"><i class="fas fa-chevron-right"></i></div>
+                    <div class="r-step">
+                        <div class="r-icon"><i class="fas fa-laptop-code"></i></div>
+                        <h5>ADVANCED TECHNOLOGY</h5>
+                    </div>
+                    <div class="r-arrow"><i class="fas fa-chevron-right"></i></div>
+                    <div class="r-step">
+                        <div class="r-icon"><i class="fas fa-tools"></i></div>
+                        <h5>HANDS-ON PRACTICE</h5>
+                    </div>
+                    <div class="r-arrow"><i class="fas fa-chevron-right"></i></div>
+                    <div class="r-step">
+                        <div class="r-icon"><i class="fas fa-project-diagram"></i></div>
+                        <h5>PROJECT APPLICATION</h5>
+                    </div>
+                    <div class="r-arrow"><i class="fas fa-chevron-right"></i></div>
+                    <div class="r-step">
+                        <div class="r-icon"><i class="fas fa-microchip"></i></div>
+                        <h5>AI INTEGRATION</h5>
+                    </div>
+                    <div class="r-arrow"><i class="fas fa-chevron-right"></i></div>
+                    <div class="r-step final-r">
+                        <div class="r-icon"><i class="fas fa-user-tie"></i></div>
+                        <h5>PLACEMENT READINESS</h5>
+                    </div>
+                </div>
+                
+
+            </div>
+        </section>
+
+    </div>
+
+    <!-- The original Python and Java Views should be preserved here -->
+    <!-- I will append the python and java sections from the existing index.html -->
+<!-- PYTHON VIEW -->
+    <!-- ============================================== -->
+    <div id="python-view" class="view-section python-theme">
+        <header class="track-hero reveal">
+            <div class="container">
+                <i class="fab fa-python program-icon" style="color: var(--accent-python-alt); font-size: 5rem;"></i>
+                <h1>PYTHON + AI PLACEMENT TRAINING</h1>
+                <p class="track-subtitle">10-Day Advanced Industry-Oriented Program</p>
+                <div class="track-info-boxes">
+                    <div class="info-box"><h4>Morning</h4><p>Technical Training + Hands-on Lab</p></div>
+                    <div class="info-box"><h4>Afternoon</h4><p>2-Hour Project Implementation</p></div>
+                    <div class="info-box"><h4>Important</h4><p>Project starts Day 1, evolves daily to Day 10</p></div>
+                </div>
+            </div>
+        </header>
+
+        <section id="py-week1" class="section-pad">
+            <div class="container">
+                <h2 class="section-title python-title">PART 1 - WEEK 1</h2>
+                
+                <!-- Day 1 -->
+                <div class="day-card reveal" id="py-day1">
+                    <div class="day-header">
+                        <span class="day-badge">DAY 01</span>
+                        <h3 class="day-title">Python Core & Generative AI Assisted Coding</h3>
+                    </div>
+                    <div class="day-content">
+                        <div>
+                            <ul class="topic-list">
+                                <li>Internal Python Memory Management</li>
+                                <li>Advanced Type Hinting & Annotations</li>
+                                <li>Structural Pattern Matching (Python 3.10+)</li>
+                                <li>Using Gen AI for Code Generation</li>
+                                <li>AI-Driven Debugging & Workflows</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <div class="project-box">
+                                <h4 style="color: var(--accent-python-alt);">PROJECT IMPLEMENTATION</h4>
+                                <ul class="topic-list">
+                                    <li>Python AI Project Environment Setup</li>
+                                    <li>Connecting to Gen AI Developer APIs</li>
+                                    <li>Environment Variables & Security</li>
+                                    <li>Basic AI Chatbot Structure</li>
+                                </ul>
+                                <div class="milestone">MILESTONE: AI Project Foundation</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Day 2 -->
+                <div class="day-card reveal" id="py-day2">
+                    <div class="day-header">
+                        <span class="day-badge">DAY 02</span>
+                        <h3 class="day-title">Advanced Data Structures & Vectorization</h3>
+                    </div>
+                    <div class="day-content">
+                        <div>
+                            <ul class="topic-list">
+                                <li>High-Performance Collections (deque, Counter)</li>
+                                <li>Memory Profiling Data Structures</li>
+                                <li>Vectorization basics with NumPy</li>
+                                <li>Data Preparation & Chunking for Gen AI</li>
+                                <li>Processing Large JSON Datasets for LLMs</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <div class="project-box">
+                                <h4 style="color: var(--accent-python-alt);">PROJECT IMPLEMENTATION</h4>
+                                <ul class="topic-list">
+                                    <li>Vectorization of Text Data</li>
+                                    <li>Creating Data Pipelines</li>
+                                    <li>Handling LLM JSON Responses</li>
+                                    <li>Error Handling & Retry Logic</li>
+                                </ul>
+                                <div class="milestone">MILESTONE: AI Data Processing Pipeline</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Day 3 -->
+                <div class="day-card reveal" id="py-day3">
+                    <div class="day-header">
+                        <span class="day-badge">DAY 03</span>
+                        <h3 class="day-title">Functional Programming & Async I/O</h3>
+                    </div>
+                    <div class="day-content">
+                        <div>
+                            <ul class="topic-list">
+                                <li>Closures, Decorators & Metaclasses</li>
+                                <li>Generators & Coroutines (yield)</li>
+                                <li>Asynchronous Programming (asyncio)</li>
+                                <li>Concurrent API calls to Gen AI</li>
+                                <li>Building an Async Task Queue</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <div class="project-box">
+                                <h4 style="color: var(--accent-python-alt);">PROJECT IMPLEMENTATION</h4>
+                                <ul class="topic-list">
+                                    <li>Async Functions for API Calls</li>
+                                    <li>Concurrent LLM Prompts</li>
+                                    <li>Rate Limiting & Throttling</li>
+                                    <li>Managing Async State</li>
+                                </ul>
+                                <div class="milestone">MILESTONE: High-Performance Async AI Wrapper</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Day 4 -->
+                <div class="day-card reveal" id="py-day4">
+                    <div class="day-header">
+                        <span class="day-badge">DAY 04</span>
+                        <h3 class="day-title">Object-Oriented Architecture & Design Patterns</h3>
+                    </div>
+                    <div class="day-content">
+                        <div>
+                            <ul class="topic-list">
+                                <li>SOLID Principles in Python</li>
+                                <li>Advanced Magic Methods</li>
+                                <li>Factory & Singleton Patterns</li>
+                                <li>Building a Gen AI Wrapper Class</li>
+                                <li>Dependency Injection for ML Models</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <div class="project-box">
+                                <h4 style="color: var(--accent-python-alt);">PROJECT IMPLEMENTATION</h4>
+                                <ul class="topic-list">
+                                    <li>OOP Architecture for AI App</li>
+                                    <li>LLM Adapter Pattern Implementation</li>
+                                    <li>Context Window Management</li>
+                                    <li>Session Memory Handling</li>
+                                </ul>
+                                <div class="milestone">MILESTONE: Modular AI Architecture</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Day 5 -->
+                <div class="day-card reveal" id="py-day5">
+                    <div class="day-header">
+                        <span class="day-badge">DAY 05</span>
+                        <h3 class="day-title">Advanced Python + Gen AI Mini Milestone</h3>
+                    </div>
+                    <div class="day-content">
+                        <div>
+                            <ul class="topic-list">
+                                <li>Integrating OpenAI/Gemini API</li>
+                                <li>Context Window & Token Management</li>
+                                <li>Prompt Chaining & System Prompts</li>
+                                <li>Error Handling & Retry Strategies for LLMs</li>
+                                <li>Building Custom AI Tools</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <div class="project-box">
+                                <h4 style="color: var(--accent-python-alt);">PRACTICAL MILESTONE: AI RESUME PARSER</h4>
+                                <div class="ai-flow-steps">
+                                    <span>Raw Resume</span> <i>â†’</i> <span>Python Data</span> <i>â†’</i> <span>AI Extraction</span> <i>â†’</i> <span>JSON Skills</span> <i>â†’</i> <span>Insights</span>
+                                </div>
+                                <ul class="topic-list" style="margin-top: 15px;">
+                                    <li>Mock JSON Data Generation</li>
+                                    <li>Student-Job Matching Engine</li>
+                                    <li>Initial Prompt Engineering for Resume Analysis</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="py-week2" class="section-pad" style="background: var(--bg-secondary);">
+            <div class="container">
+                <h2 class="section-title python-title">PART 2 - WEEK 2</h2>
+
+                <!-- Day 6 -->
+                <div class="day-card reveal" id="py-day6">
+                    <div class="day-header">
+                        <span class="day-badge">DAY 06</span>
+                        <h3 class="day-title">Performance Optimization & Data Pipelines</h3>
+                    </div>
+                    <div class="day-content">
+                        <div>
+                            <ul class="topic-list">
+                                <li>Multithreading vs Multiprocessing</li>
+                                <li>GIL (Global Interpreter Lock) internals</li>
+                                <li>Cython & C-Extensions overview</li>
+                                <li>Building Data ETL Pipelines for AI</li>
+                                <li>Real-time data streaming techniques</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <div class="project-box">
+                                <h4 style="color: var(--accent-python-alt);">PROJECT IMPLEMENTATION</h4>
+                                <ul class="topic-list">
+                                    <li>Multithreaded Data Ingestion</li>
+                                    <li>Streaming AI Responses</li>
+                                    <li>Optimizing LLM Context Assembly</li>
+                                    <li>Caching AI Responses</li>
+                                </ul>
+                                <div class="milestone">MILESTONE: Scalable Data Ingestion Layer</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Day 7 -->
+                <div class="day-card reveal" id="py-day7">
+                    <div class="day-header">
+                        <span class="day-badge">DAY 07</span>
+                        <h3 class="day-title">Database Engineering & Vector Databases</h3>
+                    </div>
+                    <div class="day-content">
+                        <div>
+                            <ul class="topic-list">
+                                <li>Advanced PostgreSQL (Window functions)</li>
+                                <li>SQLAlchemy ORM Advanced Queries</li>
+                                <li>Intro to Vector Databases (ChromaDB)</li>
+                                <li>Storing and Querying AI Embeddings</li>
+                                <li>Semantic Search Implementation</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <div class="project-box">
+                                <h4 style="color: var(--accent-python-alt);">PROJECT IMPLEMENTATION</h4>
+                                <ul class="topic-list">
+                                    <li>Setup Vector Database</li>
+                                    <li>Generate Text Embeddings</li>
+                                    <li>Store and Retrieve Context</li>
+                                    <li>Implement Semantic Search</li>
+                                </ul>
+                                <div class="milestone">MILESTONE: Vector Search & Embeddings Engine</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Day 8 -->
+                <div class="day-card reveal" id="py-day8">
+                    <div class="day-header">
+                        <span class="day-badge">DAY 08</span>
+                        <h3 class="day-title">REST API, FastAPI & Generative AI Integration</h3>
+                    </div>
+                    <div class="day-content">
+                        <div>
+                            <ul class="topic-list">
+                                <li>Building high-performance APIs (FastAPI)</li>
+                                <li>Pydantic Models & Validation</li>
+                                <li>JWT Authentication & Security</li>
+                                <li>Exposing Gen AI via REST endpoints</li>
+                                <li>WebSocket integration for Streaming</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <div class="project-box">
+                                <h4 style="color: var(--accent-python-alt);">PROJECT IMPLEMENTATION</h4>
+                                <ul class="topic-list">
+                                    <li>FastAPI Backend Architecture</li>
+                                    <li>Create REST Endpoints for AI</li>
+                                    <li>Implement WebSockets for Streaming</li>
+                                    <li>Swagger API Documentation</li>
+                                </ul>
+                                <div class="milestone">MILESTONE: Gen AI Backend API</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Day 9 -->
+                <div class="day-card reveal" id="py-day9">
+                    <div class="day-header">
+                        <span class="day-badge">DAY 09</span>
+                        <h3 class="day-title">Intelligent Applications & RAG Architecture</h3>
+                    </div>
+                    <div class="day-content">
+                        <div>
+                            <ul class="topic-list">
+                                <li>Retrieval-Augmented Generation (RAG)</li>
+                                <li>LangChain / LlamaIndex Fundamentals</li>
+                                <li>Chatbots with Custom Knowledge Base</li>
+                                <li>Prompt Chaining & AI Agents</li>
+                                <li>Automated Decision Making Systems</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <div class="project-box">
+                                <h4 style="color: var(--accent-python-alt);">PROJECT IMPLEMENTATION</h4>
+                                <ul class="topic-list">
+                                    <li>Integrate RAG Pipeline</li>
+                                    <li>Connect Vector DB with LLM</li>
+                                    <li>Implement Custom AI Agent</li>
+                                    <li>Advanced Prompt Orchestration</li>
+                                </ul>
+                                <div class="milestone">MILESTONE: RAG-Powered Intelligent System</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Day 10 -->
+                <div class="day-card reveal" id="py-day10">
+                    <div class="day-header">
+                        <span class="day-badge">DAY 10</span>
+                        <h3 class="day-title">Industry AI Application & Placement Readiness</h3>
+                    </div>
+                    
+                    <div class="project-box" style="margin-bottom: 30px;">
+                        <h4 style="color: var(--accent-python-alt);">INDUSTRY CASE STUDY: AI-POWERED STUDENT PLACEMENT INTELLIGENCE PLATFORM</h4>
+                        <div class="day-content" style="margin-top: 15px;">
+                            <div>
+                                <h5>Core & AI Modules</h5>
+                                <ul class="topic-list" style="margin-top: 10px;">
+                                    <li>Student Profile & Resume Management</li>
+                                    <li>Eligibility Engine & Job Matching</li>
+                                    <li>AI Resume Information Extraction</li>
+                                    <li>Natural-Language Placement Assistant</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h5>Final Technical Flow</h5>
+                                <div class="ai-flow-steps" style="margin-top: 10px;">
+                                    <span>Python</span> <i>â†’</i> <span>Flask</span> <i>â†’</i> <span>REST API</span> <i>â†’</i> <span>Database</span> <i>â†’</i> <span>AI Services</span> <i>â†’</i> <span>RAG</span> <i>â†’</i> <span>Insights</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="day-content">
+                        <div>
+                            <h4 style="color: var(--accent-python-alt); margin-bottom: 10px;">Advanced AI Concepts</h4>
+                            <ul class="topic-list">
+                                <li>Embeddings & Vector Databases</li>
+                                <li>Semantic Search</li>
+                                <li>RAG Architecture</li>
+                                <li>AI Agents & Tool Calling</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 style="color: var(--accent-python-alt); margin-bottom: 10px;">Placement Readiness</h4>
+                            <ul class="topic-list">
+                                <li>Advanced Python Coding</li>
+                                <li>SQL Problem Solving</li>
+                                <li>Debugging & API Backend Questions</li>
+                                <li>Technical Mock Interview</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Final Outcome -->
+                <div class="day-card reveal" style="border-color: var(--accent-python-alt); background: rgba(48, 105, 152, 0.05);">
+                    <h3 style="color: var(--accent-python-alt); text-align: center; margin-bottom: 20px;">PYTHON - FINAL OUTCOMES</h3>
+                    <ul class="topic-list" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 15px;">
+                        <li>Develop Advanced Python Applications</li>
+                        <li>Apply OOP & Pythonic Programming</li>
+                        <li>Work with SQL & Databases</li>
+                        <li>Build Flask Backend Applications</li>
+                        <li>Develop REST APIs</li>
+                        <li>Integrate Generative AI</li>
+                        <li>Apply Prompt Engineering</li>
+                        <li>Understand Embeddings & Semantic Search</li>
+                        <li>Understand RAG Architecture</li>
+                        <li>Explore AI Agents & Tool Calling</li>
+                        <li>Solve Placement-Oriented Coding Problems</li>
+                        <li>Face Python, SQL, Backend & AI Interviews</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- ============================================== -->
+    <!-- JAVA VIEW -->
+    <!-- ============================================== -->
+    <div id="java-view" class="view-section java-theme">
+        <header class="track-hero reveal">
+            <div class="container">
+                <i class="fab fa-java program-icon" style="color: var(--accent-java); font-size: 5rem;"></i>
+                <h1>JAVA + AI PLACEMENT TRAINING</h1>
+                <p class="track-subtitle">10-Day Advanced Industry-Oriented Program</p>
+                <div class="track-info-boxes">
+                    <div class="info-box"><h4 style="color: var(--accent-java);">Morning</h4><p>Technical Training + Hands-on Lab</p></div>
+                    <div class="info-box"><h4 style="color: var(--accent-java);">Afternoon</h4><p>2-Hour Continuous Project Implementation</p></div>
+                    <div class="info-box"><h4 style="color: var(--accent-java);">Important</h4><p>Project starts Day 1, evolves daily to Day 10</p></div>
+                </div>
+            </div>
+        </header>
+
+        <section id="jv-week1" class="section-pad">
+            <div class="container">
+                <h2 class="section-title java-title">PART 1 - WEEK 1</h2>
+
+                <!-- Day 1 -->
+                <div class="day-card reveal" id="jv-day1">
+                    <div class="day-header">
+                        <span class="day-badge">DAY 01</span>
+                        <h3 class="day-title">Java Core Internals & Gen AI Assisted Coding</h3>
+                    </div>
+                    <div class="day-content">
+                        <div>
+                            <ul class="topic-list">
+                                <li>JVM Architecture & Bytecode execution</li>
+                                <li>Advanced String Handling & Memory Pool</li>
+                                <li>Java 17/21 Features (Records, Pattern Matching)</li>
+                                <li>Using Gen AI for Boilerplate Generation</li>
+                                <li>AI-Driven Code Refactoring & Analysis</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <div class="project-box">
+                                <h4 style="color: var(--accent-java);">PROJECT IMPLEMENTATION</h4>
+                                <ul class="topic-list">
+                                    <li>Enterprise App Architecture</li>
+                                    <li>Java AI Project Setup (Maven/Gradle)</li>
+                                    <li>Connecting to Gen AI Developer Tools</li>
+                                    <li>Basic Core Application Structure</li>
+                                </ul>
+                                <div class="milestone">MILESTONE: Enterprise Project Foundation</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Day 2 -->
+                <div class="day-card reveal" id="jv-day2">
+                    <div class="day-header">
+                        <span class="day-badge">DAY 02</span>
+                        <h3 class="day-title">Advanced Data Structures & Algorithms</h3>
+                    </div>
+                    <div class="day-content">
+                        <div>
+                            <ul class="topic-list">
+                                <li>Internal working of HashMap & ConcurrentHashMap</li>
+                                <li>Red-Black Trees & TreeMap internals</li>
+                                <li>Custom Data Structures Implementation</li>
+                                <li>Time & Space Complexity Analysis</li>
+                                <li>Data Parsing & Chunking for AI Inputs</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <div class="project-box">
+                                <h4 style="color: var(--accent-java);">PROJECT IMPLEMENTATION</h4>
+                                <ul class="topic-list">
+                                    <li>Efficient Data Parsing</li>
+                                    <li>Chunking Text for Embeddings</li>
+                                    <li>Handling Large JSON API Responses</li>
+                                    <li>Memory-efficient Data Storage</li>
+                                </ul>
+                                <div class="milestone">MILESTONE: AI Data Processing Module</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Day 3 -->
+                <div class="day-card reveal" id="jv-day3">
+                    <div class="day-header">
+                        <span class="day-badge">DAY 03</span>
+                        <h3 class="day-title">Streams, Lambdas & Functional Paradigms</h3>
+                    </div>
+                    <div class="day-content">
+                        <div>
+                            <ul class="topic-list">
+                                <li>Advanced Stream API (Collectors, Grouping)</li>
+                                <li>Parallel Streams & Performance</li>
+                                <li>Method References & Custom Interfaces</li>
+                                <li>Reactive Programming concepts</li>
+                                <li>Transforming Data for Gen AI Prompts</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <div class="project-box">
+                                <h4 style="color: var(--accent-java);">PROJECT IMPLEMENTATION</h4>
+                                <ul class="topic-list">
+                                    <li>Stream-based Data Transformation</li>
+                                    <li>Parallel Processing of AI Tasks</li>
+                                    <li>Functional Interfaces for AI Callbacks</li>
+                                    <li>Reactive Data Handling</li>
+                                </ul>
+                                <div class="milestone">MILESTONE: Functional AI Data Pipeline</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Day 4 -->
+                <div class="day-card reveal" id="jv-day4">
+                    <div class="day-header">
+                        <span class="day-badge">DAY 04</span>
+                        <h3 class="day-title">Object-Oriented Design & SOLID Patterns</h3>
+                    </div>
+                    <div class="day-content">
+                        <div>
+                            <ul class="topic-list">
+                                <li>Creational, Structural & Behavioral Patterns</li>
+                                <li>Interface Segregation & Dependency Inversion</li>
+                                <li>Building Scalable Java Architectures</li>
+                                <li>Adapter Pattern for Gen AI APIs</li>
+                                <li>Facade Pattern for Complex LLMs</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <div class="project-box">
+                                <h4 style="color: var(--accent-java);">PROJECT IMPLEMENTATION</h4>
+                                <ul class="topic-list">
+                                    <li>Implement AI Adapter Interfaces</li>
+                                    <li>Facade for LLM Providers</li>
+                                    <li>Factory for Prompt Generation</li>
+                                    <li>Scalable Design Implementation</li>
+                                </ul>
+                                <div class="milestone">MILESTONE: Modular AI System Architecture</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Day 5 -->
+                <div class="day-card reveal" id="jv-day5">
+                    <div class="day-header">
+                        <span class="day-badge">DAY 05</span>
+                        <h3 class="day-title">Advanced Java + Gen AI Mini Milestone</h3>
+                    </div>
+                    <div class="day-content">
+                        <div>
+                            <ul class="topic-list">
+                                <li>Making HTTP Clients (Java 11+) requests to AI</li>
+                                <li>Parsing JSON AI responses dynamically</li>
+                                <li>Token & Rate Limit Management</li>
+                                <li>System Prompts & Context Windows</li>
+                                <li>Exception Handling for Cloud APIs</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <div class="project-box">
+                                <h4 style="color: var(--accent-java);">PRACTICAL MILESTONE: AI PERFORMANCE ANALYZER</h4>
+                                <div class="ai-flow-steps">
+                                    <span>Student Data</span> <i>â†’</i> <span>Java Processing</span> <i>â†’</i> <span>Analysis</span> <i>â†’</i> <span>AI</span> <i>â†’</i> <span>Insights</span>
+                                </div>
+                                <ul class="topic-list" style="margin-top: 15px;">
+                                    <li>Student Registration Flow</li>
+                                    <li>Studentâ€“Job Matching</li>
+                                    <li>Initial AI Insight Generation</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="jv-week2" class="section-pad" style="background: var(--bg-secondary);">
+            <div class="container">
+                <h2 class="section-title java-title">PART 2 - WEEK 2</h2>
+
+                <!-- Day 6 -->
+                <div class="day-card reveal" id="jv-day6">
+                    <div class="day-header">
+                        <span class="day-badge">DAY 06</span>
+                        <h3 class="day-title">JVM Performance, Memory & Concurrency</h3>
+                    </div>
+                    <div class="day-content">
+                        <div>
+                            <ul class="topic-list">
+                                <li>Garbage Collection Algorithms (G1GC, ZGC)</li>
+                                <li>Memory Leak Detection & Profiling</li>
+                                <li>Java Memory Model (JMM) & Volatile</li>
+                                <li>Advanced Concurrency (CompletableFuture)</li>
+                                <li>Threading for High-Throughput AI requests</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <div class="project-box">
+                                <h4 style="color: var(--accent-java);">PROJECT IMPLEMENTATION</h4>
+                                <ul class="topic-list">
+                                    <li>Async AI API Calls</li>
+                                    <li>Thread-pool Management for LLMs</li>
+                                    <li>Optimize Memory for Large Contexts</li>
+                                    <li>Concurrency Benchmarking</li>
+                                </ul>
+                                <div class="milestone">MILESTONE: High-Performance Async AI Engine</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Day 7 -->
+                <div class="day-card reveal" id="jv-day7">
+                    <div class="day-header">
+                        <span class="day-badge">DAY 07</span>
+                        <h3 class="day-title">SQL, Database Engineering & ORM</h3>
+                    </div>
+                    <div class="day-content">
+                        <div>
+                            <ul class="topic-list">
+                                <li>Advanced Relational Database Design</li>
+                                <li>Hibernate / JPA Internals & Caching (L1/L2)</li>
+                                <li>N+1 Select Problem & Optimization</li>
+                                <li>Connecting Java to Vector Databases</li>
+                                <li>Semantic Search queries in Java</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <div class="project-box">
+                                <h4 style="color: var(--accent-java);">PROJECT IMPLEMENTATION</h4>
+                                <ul class="topic-list">
+                                    <li>Setup Relational & Vector DBs</li>
+                                    <li>Entity Mapping & Relationships</li>
+                                    <li>Store/Retrieve Text Embeddings</li>
+                                    <li>Implement Semantic Search Layer</li>
+                                </ul>
+                                <div class="milestone">MILESTONE: AI-Enabled Data Access Layer</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Day 8 -->
+                <div class="day-card reveal" id="jv-day8">
+                    <div class="day-header">
+                        <span class="day-badge">DAY 08</span>
+                        <h3 class="day-title">Spring Boot, REST API & Microservices</h3>
+                    </div>
+                    <div class="day-content">
+                        <div>
+                            <ul class="topic-list">
+                                <li>Spring Core: Dependency Injection internals</li>
+                                <li>Building RESTful APIs with Spring Boot</li>
+                                <li>Spring Security (JWT, OAuth2)</li>
+                                <li>Spring AI / LangChain4J Fundamentals</li>
+                                <li>Creating Gen AI powered REST Endpoints</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <div class="project-box">
+                                <h4 style="color: var(--accent-java);">PROJECT IMPLEMENTATION</h4>
+                                <ul class="topic-list">
+                                    <li>Spring Boot Backend Setup</li>
+                                    <li>Develop Gen AI Endpoints</li>
+                                    <li>Secure API with JWT</li>
+                                    <li>Integrate LangChain4J</li>
+                                </ul>
+                                <div class="milestone">MILESTONE: Spring Boot AI Backend API</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Day 9 -->
+                <div class="day-card reveal" id="jv-day9">
+                    <div class="day-header">
+                        <span class="day-badge">DAY 09</span>
+                        <h3 class="day-title">Security, Generative AI & RAG</h3>
+                    </div>
+                    <div class="day-content">
+                        <div>
+                            <ul class="topic-list">
+                                <li>Securing AI Endpoints (Rate limiting, API Keys)</li>
+                                <li>Retrieval-Augmented Generation (RAG) in Java</li>
+                                <li>Document Loaders & Embedding Models</li>
+                                <li>Building a Context-Aware AI Chat API</li>
+                                <li>Handling Streaming AI Responses (SSE)</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <div class="project-box">
+                                <h4 style="color: var(--accent-java);">PROJECT IMPLEMENTATION</h4>
+                                <ul class="topic-list">
+                                    <li>Implement Complete RAG Pipeline</li>
+                                    <li>Server-Sent Events (SSE) for Streaming</li>
+                                    <li>Context-Aware Agent Logic</li>
+                                    <li>Security & Validation</li>
+                                </ul>
+                                <div class="milestone">MILESTONE: Secure RAG-Powered AI System</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Day 10 -->
+                <div class="day-card reveal" id="jv-day10">
+                    <div class="day-header">
+                        <span class="day-badge">DAY 10</span>
+                        <h3 class="day-title">Industry AI Application & Placement Readiness</h3>
+                    </div>
+
+                    <div class="project-box" style="margin-bottom: 30px;">
+                        <h4 style="color: var(--accent-java);">INDUSTRY CASE STUDY: AI-POWERED STUDENT PLACEMENT INTELLIGENCE PLATFORM</h4>
+                        <div class="day-content" style="margin-top: 15px;">
+                            <div>
+                                <h5>Core & AI Modules</h5>
+                                <ul class="topic-list" style="margin-top: 10px;">
+                                    <li>Student Profile & Resume Management</li>
+                                    <li>Eligibility Engine & Job Matching</li>
+                                    <li>AI Resume Information Extraction</li>
+                                    <li>Natural-Language Placement Assistant</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h5>Final Technical Flow</h5>
+                                <div class="ai-flow-steps" style="margin-top: 10px;">
+                                    <span>Java</span> <i>â†’</i> <span>Spring Boot</span> <i>â†’</i> <span>REST API</span> <i>â†’</i> <span>Database</span> <i>â†’</i> <span>AI Services</span> <i>â†’</i> <span>RAG</span> <i>â†’</i> <span>Insights</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="day-content">
+                        <div>
+                            <h4 style="color: var(--accent-java); margin-bottom: 10px;">Advanced AI Concepts</h4>
+                            <ul class="topic-list">
+                                <li>Embeddings & Vector Databases</li>
+                                <li>Semantic Search</li>
+                                <li>RAG Architecture</li>
+                                <li>AI Agents & Tool Calling</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 style="color: var(--accent-java); margin-bottom: 10px;">Placement Readiness</h4>
+                            <ul class="topic-list">
+                                <li>Advanced Java Coding & DSA Problem Solving</li>
+                                <li>SQL & Spring Boot Interview Questions</li>
+                                <li>Debugging & AI Integration Questions</li>
+                                <li>Technical Mock Interview</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Final Outcome -->
+                <div class="day-card reveal" style="border-color: var(--accent-java); background: rgba(230, 126, 0, 0.05);">
+                    <h3 style="color: var(--accent-java); text-align: center; margin-bottom: 20px;">JAVA - FINAL OUTCOMES</h3>
+                    <ul class="topic-list" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 15px;">
+                        <li>Develop Advanced Java Applications</li>
+                        <li>Apply Object-Oriented Design</li>
+                        <li>Work with Collections & Generics</li>
+                        <li>Use Stream API & Functional Programming</li>
+                        <li>Understand JVM & Performance</li>
+                        <li>Work with SQL & Hibernate</li>
+                        <li>Build Spring Boot Applications</li>
+                        <li>Develop REST APIs & Implement JWT Security</li>
+                        <li>Integrate Generative AI</li>
+                        <li>Understand Embeddings, Semantic Search & RAG</li>
+                        <li>Build AI-Enabled Backend Applications</li>
+                        <li>Face Java, SQL, Backend & AI Interviews</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </div> <!-- End of Java View -->
+
+    <!-- Global Certification Banner -->
+    <div class="global-certification-banner">
+        <div class="container cert-container">
+            <div class="cert-left">
+                <div class="cert-icon-wrapper">
+                    <i class="fas fa-award"></i>
+                </div>
+                <div class="cert-text">
+                    <h3>Industry-Recognized Certification</h3>
+                    <p>Earn a highly valued verified certificate upon successful completion of the program, demonstrating your mastery in enterprise backend and Gen AI engineering.</p>
+                </div>
+            </div>
+            <div class="cert-right">
+                <div class="msme-badge">
+                    <img src="https://cdn.corenexis.com/f/d7GCOYvhtj3.png" alt="MSME Logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" class="msme-img">
+                    <div class="msme-fallback" style="display: none;">
+                        <i class="fas fa-building"></i>
+                        <div class="msme-text">
+                            <strong>Govt. of India</strong>
+                            <span>MSME Registered</span>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
-        <div class="copyright">
-            &copy; 2026 Synovers Technologies. All rights reserved.
+    </div>
+
+    <footer class="site-footer">
+        <div class="container footer-container">
+            <div class="footer-col brand-col">
+                <div class="footer-logo">
+                    <h2 style="font-family: 'Outfit', sans-serif; font-weight: 800; color: white; letter-spacing: 1px; margin: 0 0 15px 0; font-size: 1.5rem;">SYNOVERS<span style="color: #38bdf8;">.</span></h2>
+                </div>
+                <p class="footer-desc">Empowering the next generation of engineers with advanced placement training, Generative AI, and enterprise-grade backend architecture.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-col links-col">
+                <h4>Programs</h4>
+                <ul>
+                    <li><a href="#" onclick="showView('python-view')">Python + Gen AI Program</a></li>
+                    <li><a href="#" onclick="showView('java-view')">Java + Gen AI Program</a></li>
+                    <li><a href="#industry-readiness">Industry Readiness</a></li>
+                    <li><a href="#about-us">Corporate Training</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col contact-col">
+                <h4>Contact Us</h4>
+                <ul class="contact-info">
+                    <li><i class="fas fa-map-marker-alt"></i> <span>Synovers Technologies Pvt Ltd,<br>4/97, Nehru Street, Coimbatore North,<br>TN 641009</span></li>
+                    <li><i class="fas fa-envelope"></i> <span>synovers1@gmail.com</span></li>
+                    <li><i class="fas fa-phone-alt"></i> <span>+91 9344626767</span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 Synovers Technologies. All Rights Reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
         </div>
     </footer>
 
     <script src="script.js"></script>
 </body>
 </html>
+
